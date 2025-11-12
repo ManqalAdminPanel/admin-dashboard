@@ -1,0 +1,68 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run
+
+## exception
+
+DartDevelopmentServiceException: DartDevelopmentServiceException: Failed to start Dart Development Service
+
+```
+```
+
+## flutter doctor
+
+```
+[33m[!][39m Flutter (Channel stable, 3.35.7, on Microsoft Windows [Version 10.0.22000.2538], locale en-US) [788ms]
+    [32m•[39m Flutter version 3.35.7 on channel stable at D:\flutter
+    [33m![39m Warning: `dart` on your path resolves to D:\dart-sdk\bin\dart.exe, which is not inside your current Flutter SDK
+      checkout at D:\flutter. Consider adding D:\flutter\bin to the front of your path.
+    [32m•[39m Upstream repository https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision adc9010625 (3 weeks ago), 2025-10-21 14:16:03 -0400
+    [32m•[39m Engine revision 035316565a
+    [32m•[39m Dart version 3.9.2
+    [32m•[39m DevTools version 2.48.0
+    [32m•[39m Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android,
+      enable-ios, enable-custom-devices, cli-animations, enable-lldb-debugging
+    [32m•[39m If those were intentional, you can disregard the above warnings; however it is recommended to use "git" directly
+      to perform update checks and upgrades.
+
+[32m[✓][39m Windows Version (11 Pro 64-bit, 21H2, 2009) [2.3s]
+
+[32m[✓][39m Android toolchain - develop for Android devices (Android SDK version 35.0.0) [9.7s]
+    [32m•[39m Android SDK at D:\AndroidSDK
+    [32m•[39m Emulator version 36.2.11.0 (build_id 14212360) (CL:N/A)
+    [32m•[39m Platform android-36, build-tools 35.0.0
+    [32m•[39m Java binary at: C:\Program Files\Common Files\Oracle\Java\javapath\java.exe
+      This JDK was found in the system PATH.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    [32m•[39m Java version Java(TM) SE Runtime Environment (build 24.0.2+12-54)
+    [32m•[39m All Android licenses accepted.
+
+[32m[✓][39m Chrome - develop for the web [148ms]
+    [32m•[39m Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[32m[✓][39m Visual Studio - develop Windows apps (Visual Studio Community 2022 17.14.19) [147ms]
+    [32m•[39m Visual Studio at C:\Program Files\Microsoft Visual Studio\2022\Community
+    [32m•[39m Visual Studio Community 2022 version 17.14.36623.8
+    [32m•[39m Windows 10 SDK version 10.0.26100.0
+
+[33m[!][39m Android Studio (not installed) [6ms]
+    [32m•[39m Android Studio not found; download from https://developer.android.com/studio/index.html
+      (or visit https://flutter.dev/to/windows-android-setup for detailed instructions).
+
+[32m[✓][39m VS Code (version 1.105.1) [5ms]
+    [32m•[39m VS Code at C:\Users\falcon\AppData\Local\Programs\Microsoft VS Code
+    [32m•[39m Flutter extension version 3.122.0
+
+[32m[✓][39m Connected device (2 available) [192ms]
+    [32m•[39m Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.22000.2538]
+    [32m•[39m Chrome (web)      • chrome  • web-javascript • Google Chrome 142.0.7444.135
+
+[32m[✓][39m Network resources [923ms]
+    [32m•[39m All expected network resources are available.
+
+[33m![39m Doctor found issues in 2 categories.
+```
